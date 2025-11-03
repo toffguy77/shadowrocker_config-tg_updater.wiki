@@ -37,17 +37,10 @@ flowchart TD
 
 ## Chapters
 
-1. [Telegram Bot Flow
-](Chapter 1: Telegram Bot Flow.md)
-2. [User Access Control
-](Chapter 2: User Access Control.md)
-3. [Application Settings
-](Chapter 3: Application Settings.md)
-4. [GitHub File Storage
-](Chapter 4: GitHub File Storage.md)
-5. [Rule Management Logic
-](05_rule_management_logic_.md)
-6. [Input Validation
-](Chapter 6: Input Validation.md)
-7. [Operational Metrics
-](Chapter 7: Operational Metrics.md)
+1. [[Chapter 1: Telegram Bot Flow]]
+2. [[Chapter 2: User Access Control]]
+3. [[Chapter 3: Application Settings]]
+4. [[Chapter 4: GitHub File Storage]]
+5. [[Chapter 5: Rule Management Logic]]
+6. [[Chapter 6: Input Validation]]
+7. [[Chapter 7: Operational Metrics]]

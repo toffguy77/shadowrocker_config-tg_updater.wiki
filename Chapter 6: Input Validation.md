@@ -1,6 +1,6 @@
 # Chapter 6: Input Validation
 
-In [Chapter 5: Rule Management Logic](05_rule_management_logic_.md), we learned how our bot can intelligently read, understand, and modify your Shadowrocket rule file. It knows how to parse lines, add new rules, or turn old ones into comments. But what happens if you try to add a rule that's simply… wrong?
+In [[Chapter 5: Rule Management Logic]], we learned how our bot can intelligently read, understand, and modify your Shadowrocket rule file. It knows how to parse lines, add new rules, or turn old ones into comments. But what happens if you try to add a rule that's simply… wrong?
 
 Imagine you're trying to add a new website domain to your Shadowrocket configuration. You tell the bot you want to add a domain, and then you accidentally type "not@a!real_domain" instead of "example.com". What should the bot do?
 
@@ -38,7 +38,7 @@ Let's revisit our central use case: **Adding a new rule to your Shadowrocket con
 2.  **You provide the value**: You type in your desired rule value, for instance, `google.com`.
 3.  **The bot calls the validator**: Before doing anything else, the bot passes `google.com` to the appropriate validator (in this case, the domain validator).
 4.  **Validator checks and normalizes**: The validator examines "google.com". It determines it's a valid domain and might normalize it to "google.com" (if you had typed something like "GOOGLE.COM"). It returns `True` (meaning "valid") and the normalized value.
-5.  **Bot proceeds**: Since the input is valid, the bot proceeds to the next steps: checking for duplicates, asking for confirmation, and eventually [saving the rule to GitHub](Chapter 4: GitHub File Storage.md) using the [Rule Management Logic](05_rule_management_logic_.md).
+5.  **Bot proceeds**: Since the input is valid, the bot proceeds to the next steps: checking for duplicates, asking for confirmation, and eventually [[saving the rule to GitHub|Chapter 4: GitHub File Storage]] using the [[Rule Management Logic|Chapter 5: Rule Management Logic]].
 
 But what if you typed `not@a!domain`?
 
@@ -233,4 +233,4 @@ These tests are crucial to ensure the validators work as expected, catching pote
 
 Input Validation is the bot's essential "quality control inspector." By using the `validators` module, the bot ensures that all user input, whether it's a domain, IP address, or keyword, adheres to the correct format and structure *before* it's processed or saved. This prevents bad data from ever entering your Shadowrocket configuration, greatly improving the bot's reliability and providing helpful, specific error messages when mistakes are made. It ensures a smooth and error-free experience for managing your rules.
 
-Now that our bot can confidently validate user input, how do we keep track of how often rules are added, deleted, or if validation fails? That's what we'll explore in the next chapter: [Operational Metrics](Chapter 7: Operational Metrics.md).
+Now that our bot can confidently validate user input, how do we keep track of how often rules are added, deleted, or if validation fails? That's what we'll explore in the next chapter: [[Operational Metrics|Chapter 7: Operational Metrics]].

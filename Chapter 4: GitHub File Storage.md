@@ -25,7 +25,7 @@ The `GitHubFileStore` focuses on two main tasks:
 1.  **`fetch`**: This is like asking the librarian to **retrieve** the latest version of your Shadowrocket rules file from GitHub. It brings the "book" to the bot.
 2.  **`commit`**: This is like asking the librarian to **save** a modified version of your rules file back to GitHub. It takes the updated "book" and puts it back in the vault.
 
-This separation means the rest of our bot's code (like the [Rule Management Logic](05_rule_management_logic_.md)) doesn't need to worry about *how* to talk to GitHub; it just asks the `GitHubFileStore` to do it.
+This separation means the rest of our bot's code (like the [[Rule Management Logic|Chapter 5: Rule Management Logic]]) doesn't need to worry about *how* to talk to GitHub; it just asks the `GitHubFileStore` to do it.
 
 ## How it Works: A Bot's Example
 
@@ -34,7 +34,7 @@ When you, an authorized user ([User Access Control](Chapter 2: User Access Contr
 
 1.  The bot's [Handlers](Chapter 1: Telegram Bot Flow.md) will decide it's time to modify the rules file.
 2.  It will ask the `GitHubFileStore` to `fetch` the current rules.
-3.  Once it has the current rules, the [Rule Management Logic](05_rule_management_logic_.md) will add your new rule to the text.
+3.  Once it has the current rules, the [[Rule Management Logic|Chapter 5: Rule Management Logic]] will add your new rule to the text.
 4.  Finally, it will ask the `GitHubFileStore` to `commit` the updated text back to GitHub.
 
 ### Using the Librarian (Simplified Code Example)
@@ -252,4 +252,4 @@ These static methods make sure that when rules are added or deleted, the commit 
 
 The `GitHubFileStore` is the diligent librarian of our bot, handling all the complex interactions with GitHub's API. It expertly `fetch`es the latest Shadowrocket rules and `commit`s any modifications, taking care of authentication, data encoding, and even handling network issues or conflicts. This abstraction is vital because it allows the rest of our bot to simply "ask for the rules" or "save the rules" without needing to understand the intricate details of GitHub's inner workings.
 
-Now that our bot knows *how* to store and retrieve files from GitHub, the next logical step is to understand *what* it stores and how it manages the rules within that file. That's what we'll explore in the next chapter: [Rule Management Logic](05_rule_management_logic_.md).
+Now that our bot knows *how* to store and retrieve files from GitHub, the next logical step is to understand *what* it stores and how it manages the rules within that file. That's what we'll explore in the next chapter: [[Rule Management Logic|Chapter 5: Rule Management Logic]].

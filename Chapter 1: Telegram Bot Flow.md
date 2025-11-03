@@ -200,4 +200,4 @@ The `on_enter_value` function retrieves the rule type from `state.get_data()`, p
 
 You've just learned about the core of how our Telegram bot communicates and interacts! The **Dispatcher** acts as the central control, directing all incoming messages. **Handlers** are the specialized workers that respond to specific commands or user inputs. And **States** help the bot remember where it is in a multi-step conversation, making the interaction smooth and intuitive.
 
-This basic "flow" is crucial for any interactive bot. But what happens if an unauthorized user tries to add or view rules? We need a way to control who can use these commands. That's exactly what we'll cover in the next chapter: [User Access Control](02_user_access_control_.md).
+This basic "flow" is crucial for any interactive bot. But what happens if an unauthorized user tries to add or view rules? We need a way to control who can use these commands. That's exactly what we'll cover in the next chapter: [[User Access Control|Chapter 2: User Access Control]].
