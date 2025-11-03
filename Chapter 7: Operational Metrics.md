@@ -1,6 +1,6 @@
 # Chapter 7: Operational Metrics
 
-In [Chapter 6: Input Validation](06_input_validation_.md), we learned how our bot carefully checks user input to prevent errors. That's great for reliability! But imagine running your bot for days, weeks, or even months. How do you know if it's actually doing well? Is it used frequently? Are there a lot of errors that you don't notice? Is GitHub responding quickly, or is it causing delays?
+In [Chapter 6: Input Validation](Chapter 6: Input Validation.md), we learned how our bot carefully checks user input to prevent errors. That's great for reliability! But imagine running your bot for days, weeks, or even months. How do you know if it's actually doing well? Is it used frequently? Are there a lot of errors that you don't notice? Is GitHub responding quickly, or is it causing delays?
 
 This is where **Operational Metrics** come in. Think of this as the bot's "scorekeeper" or "health monitor." It provides real-time insights into how your bot is performing and what it's doing. Instead of just running quietly, the bot can now tell you its "vital signs," like:
 
@@ -56,7 +56,7 @@ To make use of operational metrics, you need to:
 
 ### 1. Configure the Metrics Port
 
-The bot needs to know which network address and port to use for exposing its metrics data. This is set in your bot's [Application Settings](03_application_settings_.md), specifically the `METRICS_ADDR` variable in your `.env` file.
+The bot needs to know which network address and port to use for exposing its metrics data. This is set in your bot's [Application Settings](Chapter 3: Application Settings.md), specifically the `METRICS_ADDR` variable in your `.env` file.
 
 ```dotenv
 # File: .env

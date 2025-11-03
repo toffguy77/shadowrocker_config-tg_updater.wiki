@@ -1,6 +1,6 @@
 # Chapter 3: Application Settings
 
-In [Chapter 2: User Access Control](02_user_access_control_.md), we learned how important it is to secure our bot by only allowing authorized users to interact with it. We even saw a setting called `ALLOWED_USERS` in action. But where do these settings come from? How does the bot know what your Telegram token is, or which GitHub repository to save rules to?
+In [Chapter 2: User Access Control](Chapter 2: User Access Control.md), we learned how important it is to secure our bot by only allowing authorized users to interact with it. We even saw a setting called `ALLOWED_USERS` in action. But where do these settings come from? How does the bot know what your Telegram token is, or which GitHub repository to save rules to?
 
 Imagine your bot is a smart appliance, like a fancy coffee maker. To make the perfect coffee, it needs instructions: "Use these beans," "brew at this temperature," "serve in this cup." Our bot is similar; it needs its own set of instructions to function correctly. This is where **Application Settings** come in.
 
@@ -51,7 +51,7 @@ All of your bot's essential instructions are stored in a file named `.env` in th
         *   `GITHUB_REPO`: The name of the repository (e.g., `shadowrocket-configuration-file`).
         *   `GITHUB_PATH`: The full path to your rules file *inside* the repository (e.g., `rules/private.list`).
         *   `GITHUB_BRANCH`: The branch where your rules file resides (usually `main`).
-    *   `ALLOWED_USERS`: Your Telegram user ID(s) (comma-separated if more than one), as we discussed in [Chapter 2: User Access Control](02_user_access_control_.md).
+    *   `ALLOWED_USERS`: Your Telegram user ID(s) (comma-separated if more than one), as we discussed in [Chapter 2: User Access Control](Chapter 2: User Access Control.md).
 
     **Example `.env` (filled out):**
 
@@ -190,4 +190,4 @@ Here, `settings = get_settings()` loads all the configurations. Then, `bot = Bot
 
 Application Settings are the brain of our bot, providing all the essential instructions it needs to operate securely and flexibly. By using `.env` files and a robust Settings Manager, we can keep sensitive information safe and easily customize the bot without changing its code. This makes our bot easy to deploy and maintain.
 
-Now that our bot knows who it is and who can talk to it, how does it actually *store* and *retrieve* those Shadowrocket rules? That's what we'll explore in the next chapter: [GitHub File Storage](04_github_file_storage_.md).
+Now that our bot knows who it is and who can talk to it, how does it actually *store* and *retrieve* those Shadowrocket rules? That's what we'll explore in the next chapter: [GitHub File Storage](Chapter 4: GitHub File Storage.md).

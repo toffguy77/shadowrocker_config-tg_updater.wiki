@@ -1,6 +1,6 @@
 # Chapter 4: GitHub File Storage
 
-In [Chapter 3: Application Settings](03_application_settings_.md), we learned how our bot gets all its essential instructions, like its Telegram token and, crucially, all the details about your GitHub repository: the owner, the repository name, the specific path to your Shadowrocket rules file, and the branch. But knowing *where* the file is doesn't mean the bot can magically interact with it.
+In [Chapter 3: Application Settings](Chapter 3: Application Settings.md), we learned how our bot gets all its essential instructions, like its Telegram token and, crucially, all the details about your GitHub repository: the owner, the repository name, the specific path to your Shadowrocket rules file, and the branch. But knowing *where* the file is doesn't mean the bot can magically interact with it.
 
 Imagine you have a special notebook where you write down all your Shadowrocket rules. This notebook isn't just lying on your desk; it's securely stored in a digital vault on GitHub. How does our bot, a digital assistant, actually *open* that vault, *read* the current rules, *add* a new rule, and then *save* the updated notebook back into the vault?
 
@@ -14,7 +14,7 @@ GitHub is a powerful platform, but interacting with it programmatically isn't as
 *   **Data Format**: Files are stored and retrieved in specific ways (like being encoded in Base64).
 *   **Reliability**: What if the internet connection is flaky, or GitHub is temporarily busy?
 
-If our bot's "brain" ([Telegram Bot Flow](01_telegram_bot_flow_.md)) had to worry about all these technical details every time it wanted to add a rule, it would get very complicated!
+If our bot's "brain" ([Telegram Bot Flow](Chapter 1: Telegram Bot Flow.md)) had to worry about all these technical details every time it wanted to add a rule, it would get very complicated!
 
 ## The Solution: The `GitHubFileStore` Librarian
 
@@ -30,9 +30,9 @@ This separation means the rest of our bot's code (like the [Rule Management Logi
 ## How it Works: A Bot's Example
 
 Let's revisit our core use case: **Adding a new rule to your Shadowrocket configuration** through the bot.
-When you, an authorized user ([User Access Control](02_user_access_control_.md)), use the bot to add a rule:
+When you, an authorized user ([User Access Control](Chapter 2: User Access Control.md)), use the bot to add a rule:
 
-1.  The bot's [Handlers](01_telegram_bot_flow_.md) will decide it's time to modify the rules file.
+1.  The bot's [Handlers](Chapter 1: Telegram Bot Flow.md) will decide it's time to modify the rules file.
 2.  It will ask the `GitHubFileStore` to `fetch` the current rules.
 3.  Once it has the current rules, the [Rule Management Logic](05_rule_management_logic_.md) will add your new rule to the text.
 4.  Finally, it will ask the `GitHubFileStore` to `commit` the updated text back to GitHub.
@@ -41,7 +41,7 @@ When you, an authorized user ([User Access Control](02_user_access_control_.md))
 
 You typically won't directly write this code yourself, but it's what happens behind the scenes in our bot's handlers.
 
-First, the bot needs to get an instance of our `GitHubFileStore` librarian. This librarian needs to know all the GitHub settings we configured in [Chapter 3: Application Settings](03_application_settings_.md).
+First, the bot needs to get an instance of our `GitHubFileStore` librarian. This librarian needs to know all the GitHub settings we configured in [Chapter 3: Application Settings](Chapter 3: Application Settings.md).
 
 ```python
 # Imagine this is inside a bot handler

@@ -1,6 +1,6 @@
 # Chapter 5: Rule Management Logic
 
-In [Chapter 4: GitHub File Storage](04_github_file_storage_.md), we explored how our bot's "librarian" (`GitHubFileStore`) fetches your Shadowrocket rules file from GitHub and saves it back. Now, imagine that file arrives at the bot's desk. It's just a long string of text! How does the bot understand what's a rule, what's a comment, and how does it actually *change* a rule?
+In [Chapter 4: GitHub File Storage](Chapter 4: GitHub File Storage.md), we explored how our bot's "librarian" (`GitHubFileStore`) fetches your Shadowrocket rules file from GitHub and saves it back. Now, imagine that file arrives at the bot's desk. It's just a long string of text! How does the bot understand what's a rule, what's a comment, and how does it actually *change* a rule?
 
 This is where **Rule Management Logic** comes in. Think of this as the bot's "rulebook editor." It's the part of our system responsible for reading that raw text file, understanding each individual rule, making changes like adding or deleting rules, and then writing everything back into the correct format that Shadowrocket understands.
 
@@ -291,4 +291,4 @@ This function also works on a copy. When it finds the rule at `idx`, it creates 
 
 The **Rule Management Logic** is the bot's sophisticated "rulebook editor." It abstracts away the complexity of dealing with raw text files by converting them into structured `Rule` and `Line` objects. With powerful functions like `parse_text`, `render_lines`, `add_rule`, `delete_rule`, `find_rule_index`, and `clear_policy`, the bot can safely and efficiently manage your Shadowrocket configuration while preserving file integrity and human-readable comments.
 
-Now that our bot understands how to manage the rules themselves, we need to ensure that the rules provided by the user are actually valid before attempting to save them. That's what we'll cover in the next chapter: [Input Validation](06_input_validation_.md).
+Now that our bot understands how to manage the rules themselves, we need to ensure that the rules provided by the user are actually valid before attempting to save them. That's what we'll cover in the next chapter: [Input Validation](Chapter 6: Input Validation.md).
