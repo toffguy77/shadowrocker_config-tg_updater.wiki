@@ -27,7 +27,7 @@ Our bot solves this by reading its settings from outside the code, specifically 
 
 All of your bot's essential instructions are stored in a file named `.env` in the same folder where you run your bot.
 
-1.  **Create your `.env` file**: If you followed the [Quick Start](README.md#quick-start), you would have used `make env` to create it. It usually looks like this:
+1.  **Create your `.env` file**: If you followed the [Quick Start](https://github.com/toffguy77/shadowrocker_config-tg_updater/blob/main/README.md#quick-start), you would have used `make env` to create it. It usually looks like this:
 
     ```dotenv
     BOT_TOKEN=
